@@ -1,0 +1,17 @@
+Steps to push this project to GitHub:
+
+1. Create an empty repository on GitHub (https://github.com/new).
+2. Replace <YOUR_USERNAME> and <REPO_NAME> in the commands below.
+3. Run:
+
+git init
+git add .
+git commit -m "Initial website upload"
+git branch -M main
+git remote add origin https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
+git push -u origin main
+
+If you prefer to use GitHub CLI:
+
+gh repo create <YOUR_USERNAME>/<REPO_NAME> --public --source=. --remote=origin
+git push -u origin main
